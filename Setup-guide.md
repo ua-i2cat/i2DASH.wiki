@@ -16,7 +16,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 **Basic dependencies**
 
     sudo apt-get update
-    sudo apt-get -y install git cmake autoconf automake build-essential libass-dev libtheora-dev libvorbis-dev libmp3lame-dev libopus-dev libvpx-dev
+    sudo apt-get -y install git cmake autoconf automake build-essential libass-dev libtheora-dev libvorbis-dev
 
 libgpac-dev \
     libsdl1.2-dev libtool libva-dev libvdpau-dev libx11-dev \
@@ -33,12 +33,23 @@ libgpac-dev \
 
 **x264**
 
-    wget http://download.videolan.org/pub/x264/snapshots/last_x264.tar.bz2
-    tar xjvf last_x264.tar.bz2
-    cd x264-snapshot
+    git clone git://git.videolan.org/x264.git
+    cd x264
     ./configure --enable-shared
     make
     sudo make install
+
+**libmp3lame**
+
+    sudo apt-get install libmp3lame-dev
+
+**libopus**
+
+    sudo apt-get install libopus-dev
+
+**libvpx**
+
+    sudo apt-get install libvpx-dev
 
 **FFMPEG**
 
