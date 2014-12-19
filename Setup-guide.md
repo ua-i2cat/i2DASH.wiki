@@ -16,8 +16,10 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 **Basic dependencies**
 
     sudo apt-get update
-    sudo apt-get -y install git cmake autoconf automake build-essential libass-dev libgpac-dev \
-    libsdl1.2-dev libtheora-dev libtool libva-dev libvdpau-dev libvorbis-dev libx11-dev \
+    sudo apt-get -y install git cmake autoconf automake build-essential libass-dev libtheora-dev libvorbis-dev libmp3lame-dev libopus-dev libvpx-dev
+
+libgpac-dev \
+    libsdl1.2-dev libtool libva-dev libvdpau-dev libx11-dev \
     libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev
 
 **Yasm**
@@ -37,18 +39,6 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     ./configure --enable-shared
     make
     sudo make install
-
-**libmp3lame**
-
-    sudo apt-get install libmp3lame-dev
-
-**libopus**
-
-    sudo apt-get install libopus-dev
-
-**libvpx**
-
-    sudo apt-get install libvpx-dev
 
 **FFMPEG**
 
