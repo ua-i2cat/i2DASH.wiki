@@ -2,7 +2,7 @@ Welcome to the i2DASH wiki!
 
 Please follow the [[Setup Guide]] to build i2DASH
 
-Our CI server is hosted on a Debian Wheezy distro. Wheezy provides version 4.7 of gcc but we need version 4.8 as we use C++11. Though, we changed to Jessie (testing) repositories only for the gcc packages in the following way:
+Our CI server is hosted on a Debian Wheezy distro. Wheezy provides version 4.7 of gcc but we need version 4.8 as we use C++11. Therefore, we changed to Jessie (testing) repositories only for the gcc packages in the following way:
 
 A source to jessie was added to /etc/apt/sources.list:
 
