@@ -11,7 +11,7 @@ A source to jessie was added to /etc/apt/sources.list:
 /etc/apt/preferences was edited as such:
 
     Package: *
-    Pin: release a=wheezy
+    Pin: release a=stable
     Pin-Priority: 900
 
     Package: gcc*
