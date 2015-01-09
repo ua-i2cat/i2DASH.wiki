@@ -38,3 +38,7 @@ We need the following pins
     Package: libobjc*
     Pin: release a=jessie
     Pin-Priority: 910
+
+    Package: libclang*
+    Pin: release a=jessie
+    Pin-Priority: 910
