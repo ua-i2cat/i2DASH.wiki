@@ -56,7 +56,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     make
     sudo make install
 
-# **i2dash**
+# **i2DASH**
 
     git clone https://github.com/ua-i2cat/i2DASH.git
     cd i2DASH
